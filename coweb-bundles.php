@@ -2,7 +2,7 @@
 /**
  * Plugin Name: CoWeb Bundles — חבילות מוצרים
  * Description: מוצר שהוא חבילה של מוצרים אחרים (גם וריאציות): רשימת התכולה במסך המוצר, טבלת "מה בחבילה" עם החיסכון בעמוד המוצר, תג חיסכון בקטגוריה, התכולה בסל ובהזמנה, ואזהרה כשהחבילה יקרה מהרכיבים שלה.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      Coweb
  * Requires at least: 6.5
  * Requires PHP: 7.4
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'COWEB_BUNDLES_VERSION', '1.0.0' );
+define( 'COWEB_BUNDLES_VERSION', '1.0.1' );
 define( 'COWEB_BUNDLES_DIR', plugin_dir_path( __FILE__ ) );
 define( 'COWEB_BUNDLES_URL', plugin_dir_url( __FILE__ ) );
 

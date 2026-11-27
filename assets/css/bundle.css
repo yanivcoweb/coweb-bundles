@@ -102,3 +102,12 @@
 	pointer-events: none;
 	direction: rtl;
 }
+
+/* Bundle contents inside the cart row ("החבילה כוללת") */
+.cdb-bundle-cart-list {
+	list-style: disc;
+	margin: 4px 1.2em 0 0;
+	padding: 0;
+	font-size: .9em;
+}
+.cdb-bundle-cart-list li { margin: 0 0 2px; padding: 0; }

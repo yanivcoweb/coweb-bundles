@@ -36,15 +36,13 @@ final class Display
 
     // ---- product page ------------------------------------------------------
 
+    /**
+     * On every front-end page: the contents list also shows in the cart, the checkout review
+     * and the mini-cart widget (refreshed by AJAX, so a mid-page enqueue would miss it).
+     */
     public static function enqueue(): void
     {
-        if (!function_exists('is_product') || !is_product()) {
-            return;
-        }
-        $id = get_queried_object_id();
-        if ($id > 0 && Contents::is_bundle($id)) {
-            self::enqueue_style();
-        }
+        self::enqueue_style();
     }
 
     /** Safe to call mid-page: styles enqueued after the head are printed in the footer. */
