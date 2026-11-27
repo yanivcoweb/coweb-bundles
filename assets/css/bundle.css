@@ -1,0 +1,104 @@
+/* CoWeb Bundles — "מה בחבילה" table on bundle product pages. Class names keep the cdb- prefix the theme styles. */
+.cdb-bundle {
+	--cdb-primary: #ea954b;
+	--cdb-primary-dark: #d17d2f;
+	--cdb-accent: #5c8a2f;
+	--cdb-ink: #222;
+	--cdb-muted: #6b6b6b;
+	--cdb-line: #e2ddd6;
+	--cdb-soft: #faf6f1;
+
+	direction: rtl;
+	text-align: start;
+	margin-block: 8px 24px;
+	color: var(--cdb-ink);
+}
+.cdb-bundle__title {
+	font-size: 1.15em;
+	margin: 0 0 10px;
+	padding-block-end: 6px;
+	border-block-end: 2px solid var(--cdb-primary);
+	display: inline-block;
+}
+.cdb-bundle__table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: .95em;
+	margin: 0;
+}
+.cdb-bundle__table th,
+.cdb-bundle__table td {
+	padding: 8px 6px;
+	border-block-end: 1px solid var(--cdb-line);
+	vertical-align: middle;
+	text-align: start;
+}
+.cdb-bundle__table thead th {
+	font-weight: 700;
+	color: var(--cdb-muted);
+	font-size: .85em;
+	background: var(--cdb-soft);
+	border-block-end-color: var(--cdb-primary);
+}
+.cdb-bundle__thumb { width: 56px; padding-inline-end: 0; }
+.cdb-bundle__thumb img {
+	display: block;
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border-radius: 6px;
+	border: 1px solid var(--cdb-line);
+	background: #fff;
+}
+.cdb-bundle__name a { color: var(--cdb-ink); text-decoration: none; font-weight: 700; }
+.cdb-bundle__name a:hover { color: var(--cdb-primary-dark); text-decoration: underline; }
+.cdb-bundle__variation { display: block; margin-top: 2px; font-size: .8em; font-weight: 400; color: var(--cdb-muted); }
+.cdb-bundle__qty,
+.cdb-bundle__price,
+.cdb-bundle__total,
+.cdb-bundle__th-qty,
+.cdb-bundle__th-price,
+.cdb-bundle__th-total { white-space: nowrap; }
+.cdb-bundle__qty { font-weight: 700; }
+.cdb-bundle__table tfoot th { font-weight: 400; color: var(--cdb-muted); text-align: end; }
+.cdb-bundle__table tfoot td { font-weight: 700; }
+.cdb-bundle__bundle-row th,
+.cdb-bundle__bundle-row td { color: var(--cdb-primary-dark); font-weight: 700; border-block-end: 0; }
+.cdb-bundle__savings {
+	margin: 12px 0 0;
+	padding: 10px 14px;
+	background: var(--cdb-soft);
+	border-inline-start: 4px solid var(--cdb-accent);
+	border-radius: 6px;
+	font-size: .95em;
+}
+.cdb-bundle__savings strong { color: var(--cdb-accent); }
+
+@media (max-width: 600px) {
+	.cdb-bundle__table { font-size: .85em; }
+	.cdb-bundle__thumb { width: 44px; }
+	.cdb-bundle__thumb img { width: 36px; height: 36px; }
+	.cdb-bundle__price, .cdb-bundle__th-price { display: none; }
+	.cdb-bundle__table tfoot th { text-align: start; }
+	.cdb-bundle__table tfoot th[colspan="4"] { display: table-cell; }
+}
+
+/* Savings badge on shop / category cards */
+.woocommerce ul.products li.product.cdb-bundle-card { position: relative; }
+.cdb-savings-badge {
+	position: absolute;
+	top: 10px;
+	inset-inline-start: 10px;
+	z-index: 2;
+	display: inline-block;
+	padding: 4px 12px;
+	border-radius: 999px;
+	background: #5c8a2f;
+	color: #fff;
+	font-size: .85em;
+	font-weight: 700;
+	line-height: 1.4;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, .25);
+	pointer-events: none;
+	direction: rtl;
+}
