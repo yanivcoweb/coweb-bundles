@@ -13,6 +13,8 @@ namespace Coweb\Bundles;
 final class Contents
 {
     public const META = '_coweb_bundle_contents';
+    /** The "חבילה" product type (see ProductType). */
+    public const TYPE = 'coweb_bundle';
 
     /**
      * The stored rows, cleaned.
